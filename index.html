@@ -1,1 +1,282 @@
-Hello
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quantum Simulation Lab · KAIST</title>
+  <!-- Tailwind CSS (디자인 도구) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- 깔끔한 영문 폰트 (Inter) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
+  </style>
+</head>
+<body class="bg-white text-slate-900 antialiased selection:bg-slate-900 selection:text-white">
+
+  <!-- ==================== 1. 상단 네비게이션 ==================== -->
+  <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-200/80">
+    <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+      <!-- 연구실 로고/이름 -->
+      <a href="#" class="flex items-center gap-3">
+        <span class="font-bold text-lg tracking-tight text-slate-900">JY Lab</span>
+        <span class="hidden sm:inline-block text-xs font-medium text-slate-500 border-l border-slate-300 pl-3">
+          Quantum Simulation · KAIST
+        </span>
+      </a>
+
+      <!-- 상단 메뉴 -->
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-600">
+        <a href="#research" class="hover:text-slate-900 transition">Research</a>
+        <a href="#publications" class="hover:text-slate-900 transition">Publications</a>
+        <a href="#news" class="hover:text-slate-900 transition">News</a>
+        <a href="#people" class="hover:text-slate-900 transition">People</a>
+        <a href="#join" class="px-4 py-2 rounded-full bg-slate-900 text-white hover:bg-slate-700 transition">
+          Join us
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ==================== 2. 메인 히어로 섹션 ==================== -->
+  <!-- 나중에 bg-slate-950 대신 실제 실험실 대표 사진을 배경으로 넣을 수 있습니다 -->
+  <section class="relative bg-slate-950 text-white overflow-hidden">
+    <!-- 은은한 배경 그라데이션 효과 -->
+    <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,_rgba(56,189,248,0.18),_transparent_50%),radial-gradient(circle_at_bottom_left,_rgba(99,102,241,0.15),_transparent_50%)]"></div>
+    
+    <div class="relative max-w-6xl mx-auto px-6 py-28 md:py-36">
+      <p class="text-sm font-medium tracking-widest uppercase text-sky-400 mb-4">
+        Department of Physics · KAIST
+      </p>
+      <h1 class="text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight leading-[1.1] max-w-3xl">
+        Quantum matter,<br />
+        ultracold atoms and<br />
+        many-body physics.
+      </h1>
+      <p class="mt-6 text-lg md:text-xl text-slate-300 max-w-2xl leading-relaxed font-light">
+        We control neutral atoms in optical lattices and programmable optical potentials to explore non-equilibrium quantum dynamics, localization, and quantum magnetism.
+      </p>
+      <div class="mt-10 flex flex-wrap gap-4">
+        <a href="#research" class="px-6 py-3 rounded-full bg-white text-slate-950 font-medium text-sm hover:bg-slate-200 transition">
+          Explore our research
+        </a>
+        <a href="#join" class="px-6 py-3 rounded-full border border-slate-600 text-white font-medium text-sm hover:border-white transition">
+          Join the group
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 3. 연구실 소개 (Our Group) ==================== -->
+  <section id="people" class="py-20 md:py-28 border-b border-slate-100">
+    <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-12 gap-12 items-center">
+      <div class="md:col-span-5">
+        <p class="text-xs font-semibold uppercase tracking-widest text-slate-400 mb-3">Our Group</p>
+        <h2 class="text-3xl md:text-4xl font-bold tracking-tight text-slate-900">
+          Experimental quantum simulation in Daejeon.
+        </h2>
+      </div>
+      <div class="md:col-span-7 text-slate-600 leading-relaxed space-y-4 text-base md:text-lg">
+        <p>
+          Led by Prof. Jae-yoon Choi, our laboratory at KAIST builds versatile quantum simulators using ultracold atomic gases. By combining high-resolution optical imaging with programmable light fields, we observe and control quantum many-body systems at the single-atom level.
+        </p>
+        <div class="pt-2">
+          <a href="#join" class="text-sm font-semibold text-slate-900 underline underline-offset-4 hover:text-sky-600 transition">
+            Meet the team &rarr;
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 4. 연구 주제 (Our Experiments) ==================== -->
+  <section id="research" class="py-20 md:py-28 bg-slate-50">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-widest text-slate-400 mb-2">Research</p>
+          <h2 class="text-3xl md:text-4xl font-bold tracking-tight text-slate-900">Our experiments</h2>
+        </div>
+        <p class="text-slate-500 text-sm max-w-md">
+          Investigating fundamental phenomena in strongly correlated quantum systems.
+        </p>
+      </div>
+
+      <!-- 연구 카드 3개 -->
+      <div class="grid md:grid-cols-3 gap-6">
+        <!-- 카드 1 -->
+        <article class="bg-white rounded-2xl border border-slate-200/80 overflow-hidden hover:shadow-lg transition duration-300 flex flex-col">
+          <div class="h-48 bg-slate-900 flex items-center justify-center text-slate-500 text-xs tracking-wider uppercase">
+            [Experiment Image 1]
+          </div>
+          <div class="p-6 flex-1 flex flex-col">
+            <span class="text-xs font-semibold text-sky-600 uppercase tracking-wider">Optical Lattices</span>
+            <h3 class="mt-2 text-xl font-bold text-slate-900">Many-Body Localization &amp; Dynamics</h3>
+            <p class="mt-3 text-sm text-slate-600 leading-relaxed flex-1">
+              Probing thermalization, localization transitions, and universal scaling laws in disordered two-dimensional optical lattices.
+            </p>
+          </div>
+        </article>
+
+        <!-- 카드 2 -->
+        <article class="bg-white rounded-2xl border border-slate-200/80 overflow-hidden hover:shadow-lg transition duration-300 flex flex-col">
+          <div class="h-48 bg-slate-800 flex items-center justify-center text-slate-400 text-xs tracking-wider uppercase">
+            [Experiment Image 2]
+          </div>
+          <div class="p-6 flex-1 flex flex-col">
+            <span class="text-xs font-semibold text-indigo-600 uppercase tracking-wider">Spinor Condensates</span>
+            <h3 class="mt-2 text-xl font-bold text-slate-900">Quantum Magnetism &amp; Frustration</h3>
+            <p class="mt-3 text-sm text-slate-600 leading-relaxed flex-1">
+              Studying antiferromagnetic spin correlations and geometric frustration in ultracold Lithium spinor Bose-Einstein condensates.
+            </p>
+          </div>
+        </article>
+
+        <!-- 카드 3 -->
+        <article class="bg-white rounded-2xl border border-slate-200/80 overflow-hidden hover:shadow-lg transition duration-300 flex flex-col">
+          <div class="h-48 bg-slate-900 flex items-center justify-center text-slate-500 text-xs tracking-wider uppercase">
+            [Experiment Image 3]
+          </div>
+          <div class="p-6 flex-1 flex flex-col">
+            <span class="text-xs font-semibold text-emerald-600 uppercase tracking-wider">Programmable Optics</span>
+            <h3 class="mt-2 text-xl font-bold text-slate-900">Arbitrary Optical Potentials</h3>
+            <p class="mt-3 text-sm text-slate-600 leading-relaxed flex-1">
+              Engineering custom lattice geometries and high-resolution optical arrays using Digital Micromirror Devices (DMD).
+            </p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 5. 대표 논문 (Selected Publications) ==================== -->
+  <section id="publications" class="py-20 md:py-28">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="flex items-end justify-between mb-12">
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-widest text-slate-400 mb-2">Publications</p>
+          <h2 class="text-3xl md:text-4xl font-bold tracking-tight text-slate-900">Selected recent publications</h2>
+        </div>
+        <a href="#" class="hidden sm:inline-block text-sm font-medium text-slate-600 hover:text-slate-900">
+          All publications &rarr;
+        </a>
+      </div>
+
+      <div class="space-y-6">
+        <!-- 논문 1 -->
+        <article class="group p-6 rounded-2xl border border-slate-200/80 hover:border-slate-300 transition grid md:grid-cols-12 gap-6 items-center">
+          <div class="md:col-span-3 h-36 bg-slate-100 rounded-xl flex items-center justify-center text-slate-400 text-xs">
+            [Paper Figure 1]
+          </div>
+          <div class="md:col-span-9">
+            <div class="flex flex-wrap items-center gap-2 text-xs font-medium text-slate-500 mb-2">
+              <span class="px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-700">Journal Article · 2026</span>
+              <span>Nature Physics</span>
+            </div>
+            <h3 class="text-lg md:text-xl font-bold text-slate-900 group-hover:text-sky-700 transition">
+              Sample Title: Many-Body Localization in Two-Dimensional Optical Lattices
+            </h3>
+            <p class="mt-1 text-sm text-slate-500">
+              Author A, Author B, ..., and Jae-yoon Choi
+            </p>
+            <p class="mt-3 text-sm text-slate-600 leading-relaxed">
+              A brief one-sentence summary highlighting the main experimental breakthrough and physical insight of this publication.
+            </p>
+            <div class="mt-4 flex gap-3 text-xs font-semibold">
+              <a href="#" class="px-3 py-1.5 rounded-lg bg-slate-900 text-white hover:bg-slate-700 transition">Journal</a>
+              <a href="#" class="px-3 py-1.5 rounded-lg border border-slate-300 text-slate-700 hover:border-slate-900 transition">arXiv</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 논문 2 -->
+        <article class="group p-6 rounded-2xl border border-slate-200/80 hover:border-slate-300 transition grid md:grid-cols-12 gap-6 items-center">
+          <div class="md:col-span-3 h-36 bg-slate-100 rounded-xl flex items-center justify-center text-slate-400 text-xs">
+            [Paper Figure 2]
+          </div>
+          <div class="md:col-span-9">
+            <div class="flex flex-wrap items-center gap-2 text-xs font-medium text-slate-500 mb-2">
+              <span class="px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-700">Preprint · 2026</span>
+              <span>arXiv</span>
+            </div>
+            <h3 class="text-lg md:text-xl font-bold text-slate-900 group-hover:text-sky-700 transition">
+              Sample Title: Universal Scaling in Non-Equilibrium Quantum Systems
+            </h3>
+            <p class="mt-1 text-sm text-slate-500">
+              Author C, Author D, ..., and Jae-yoon Choi
+            </p>
+            <p class="mt-3 text-sm text-slate-600 leading-relaxed">
+              Experimental observation of emergent dynamical scaling and spatial correlations in ultracold atomic gases.
+            </p>
+            <div class="mt-4 flex gap-3 text-xs font-semibold">
+              <a href="#" class="px-3 py-1.5 rounded-lg border border-slate-300 text-slate-700 hover:border-slate-900 transition">arXiv</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 6. 최신 소식 (Latest News) ==================== -->
+  <section id="news" class="py-20 md:py-28 bg-slate-50 border-t border-slate-100">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="mb-12">
+        <p class="text-xs font-semibold uppercase tracking-widest text-slate-400 mb-2">Updates</p>
+        <h2 class="text-3xl md:text-4xl font-bold tracking-tight text-slate-900">Latest news</h2>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <article class="bg-white p-6 rounded-2xl border border-slate-200/80">
+          <p class="text-xs font-medium text-slate-400">Dec 2026 · Lab News</p>
+          <h3 class="mt-2 font-bold text-slate-900 text-lg">New Lab Website Launched</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+            Welcome to our newly redesigned group website hosted on GitHub Pages.
+          </p>
+        </article>
+
+        <article class="bg-white p-6 rounded-2xl border border-slate-200/80">
+          <p class="text-xs font-medium text-slate-400">Nov 2026 · Recognition</p>
+          <h3 class="mt-2 font-bold text-slate-900 text-lg">Award &amp; Election Announcement</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+            Recent awards, fellowships, and academic milestones from our research group.
+          </p>
+        </article>
+
+        <article class="bg-white p-6 rounded-2xl border border-slate-200/80">
+          <p class="text-xs font-medium text-slate-400">Oct 2026 · Group Life</p>
+          <h3 class="mt-2 font-bold text-slate-900 text-lg">PhD Graduation Celebration</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+            Congratulations to our graduating PhD student on their successful defense!
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 7. 학생 모집 (Work with us) ==================== -->
+  <section id="join" class="py-20 md:py-24 bg-slate-950 text-white">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+      <p class="text-xs font-semibold uppercase tracking-widest text-sky-400 mb-3">Work with us</p>
+      <h2 class="text-3xl md:text-4xl font-bold tracking-tight">Curious about quantum physics?</h2>
+      <p class="mt-4 text-slate-300 text-base md:text-lg max-w-2xl mx-auto leading-relaxed">
+        We are always looking for motivated undergraduate researchers, PhD students, and postdoctoral fellows interested in experimental AMO physics and quantum simulation.
+      </p>
+      <div class="mt-8 flex justify-center gap-4">
+        <a href="mailto:your-email@kaist.ac.kr" class="px-6 py-3 rounded-full bg-white text-slate-950 font-medium text-sm hover:bg-slate-200 transition">
+          Contact Prof. Choi
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 8. 하단 푸터 (Footer) ==================== -->
+  <footer class="bg-white border-t border-slate-200 py-12 text-sm text-slate-500">
+    <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row justify-between gap-8">
+      <div>
+        <p class="font-bold text-slate-900">JY Lab · Quantum Simulation Group</p>
+        <p class="mt-1">Department of Physics, KAIST</p>
+        <p>291 Daehak-ro, Yuseong-gu, Daejeon 34141, Republic of Korea</p>
+      </div>
+      <div
