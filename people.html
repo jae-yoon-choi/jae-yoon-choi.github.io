@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>People · JY Lab · KAIST</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
+  </style>
+</head>
+<body class="bg-white text-slate-900 antialiased selection:bg-slate-900 selection:text-white">
+
+  <!-- ==================== 상단 네비게이션 ==================== -->
+  <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-200/80">
+    <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3">
+        <span class="font-bold text-lg tracking-tight text-slate-900">JY Lab</span>
+        <span class="hidden sm:inline-block text-xs font-medium text-slate-500 border-l border-slate-300 pl-3">
+          Quantum Simulation · KAIST
+        </span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-600">
+        <a href="index.html#research" class="hover:text-slate-900 transition">Research</a>
+        <a href="index.html#publications" class="hover:text-slate-900 transition">Publications</a>
+        <a href="index.html#news" class="hover:text-slate-900 transition">News</a>
+        <a href="people.html" class="text-slate-900 font-semibold">People</a>
+        <a href="index.html#join" class="px-4 py-2 rounded-full bg-slate-900 text-white hover:bg-slate-700 transition">
+          Join us
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ==================== 페이지 제목 ==================== -->
+  <section class="py-16 md:py-24 border-b border-slate-100 bg-slate-50">
+    <div class="max-w-6xl mx-auto px-6">
+      <p class="text-xs font-semibold uppercase tracking-widest text-slate-400 mb-3">Team</p>
+      <h1 class="text-4xl md:text-5xl font-bold tracking-tight text-slate-900">People</h1>
+      <p class="mt-4 text-lg text-slate-600 max-w-2xl">
+        Meet the researchers exploring ultracold atoms and quantum many-body physics at KAIST.
+      </p>
+    </div>
+  </section>
+
+  <!-- ==================== 1. Principal Investigator ==================== -->
+  <section class="py-16 md:py-20 border-b border-slate-100">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-xs font-semibold uppercase tracking-widest text-slate-400 mb-8">Principal Investigator</h2>
+      
+      <div class="grid md:grid-cols-12 gap-8 items-start">
+        <!-- 사진 자리 -->
+        <div class="md:col-span-3">
+          <div class="aspect-[4/5] bg-slate-200 rounded-2xl flex items-center justify-center text-slate-400 text-xs">
+            [PI Photo]
+          </div>
+        </div>
+        <!-- 소개 -->
+        <div class="md:col-span-9 space-y-4">
+          <div>
+            <h3 class="text-2xl font-bold text-slate-900">Jae-yoon Choi</h3>
+            <p class="text-sm font-medium text-sky-600 mt-1">Associate Professor · Department of Physics, KAIST</p>
+          </div>
+          <p class="text-slate-600 leading-relaxed max-w-2xl">
+            Brief biography goes here. Research interests include experimental quantum simulation with ultracold atomic gases, optical lattices, many-body localization, and spinor condensates.
+          </p>
+          <div class="pt-2 flex flex-wrap gap-4 text-sm font-medium text-slate-600">
+            <a href="mailto:your-email@kaist.ac.kr" class="hover:text-slate-900 underline underline-offset-4">Email</a>
+            <a href="#" class="hover:text-slate-900 underline underline-offset-4">Google Scholar</a>
+            <a href="#" class="hover:text-slate-900 underline underline-offset-4">CV (PDF)</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 2. Graduate Students & Postdocs ==================== -->
+  <section class="py-16 md:py-20 border-b border-slate-100">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-xs font-semibold uppercase tracking-widest text-slate-400 mb-8">Graduate Students &amp; Postdocs</h2>
+
+      <div class="grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
+        <!-- 구성원 카드 1 (이 블록을 복사해서 인원수만큼 늘리면 됩니다) -->
+        <div>
+          <div class="aspect-square bg-slate-100 rounded-2xl mb-4 flex items-center justify-center text-slate-400 text-xs">
+            [Photo]
+          </div>
+          <h3 class="font-bold text-slate-900 text-lg">Student Name 1</h3>
+          <p class="text-sm text-sky-600 font-medium">PhD Student</p>
+          <p class="text-xs text-slate-500 mt-1">Optical Lattice / MBL</p>
+        </div>
+
+        <!-- 구성원 카드 2 -->
+        <div>
+          <div class="aspect-square bg-slate-100 rounded-2xl mb-4 flex items-center justify-center text-slate-400 text-xs">
+            [Photo]
+          </div>
+          <h3 class="font-bold text-slate-900 text-lg">Student Name 2</h3>
+          <p class="text-sm text-sky-600 font-medium">PhD Student</p>
+          <p class="text-xs text-slate-500 mt-1">Lithium Spinor BEC</p>
+        </div>
+
+        <!-- 구성원 카드 3 -->
+        <div>
+          <div class="aspect-square bg-slate-100 rounded-2xl mb-4 flex items-center justify-center text-slate-400 text-xs">
+            [Photo]
+          </div>
+          <h3 class="font-bold text-slate-900 text-lg">Student Name 3</h3>
+          <p class="text-sm text-sky-600 font-medium">MS/PhD Student</p>
+          <p class="text-xs text-slate-500 mt-1">DMD Optical Projection</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 3. Alumni ==================== -->
+  <section class="py-16 md:py-20">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-xs font-semibold uppercase tracking-widest text-slate-400 mb-8">Alumni</h2>
+      
+      <ul class="divide-y divide-slate-100 text-sm">
+        <li class="py-3 flex flex-col sm:flex-row sm:justify-between gap-1">
+          <span class="font-semibold text-slate-900">Alumni Name 1 <span class="font-normal text-slate-500">(PhD, 2026)</span></span>
+          <span class="text-slate-600">Current Position / Institution</span>
+        </li>
+        <li class="py-3 flex flex-col sm:flex-row sm:justify-between gap-1">
+          <span class="font-semibold text-slate-900">Alumni Name 2 <span class="font-normal text-slate-500">(MS, 2025)</span></span>
+          <span class="text-slate-600">Current Position / Institution</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ==================== 하단 푸터 ==================== -->
+  <footer class="bg-white border-t border-slate-200 py-12 text-sm text-slate-500">
+    <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row justify-between gap-8">
+      <div>
+        <p class="font-bold text-slate-900">JY Lab · Quantum Simulation Group</p>
+        <p class="mt-1">Department of Physics, KAIST</p>
+        <p>291 Daehak-ro, Yuseong-gu, Daejeon 34141, Republic of Korea</p>
+      </div>
+      <div class="flex gap-6 items-start">
+        <a href="index.html#research" class="hover:text-slate-900">Research</a>
+        <a href="index.html#publications" class="hover:text-slate-900">Publications</a>
+        <a href="index.html#news" class="hover:text-slate-900">News</a>
+        <a href="people.html" class="hover:text-slate-900">People</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
