@@ -47,37 +47,65 @@
     </div>
   </section>
 
-  <!-- ==================== 1. Principal Investigator ==================== -->
+<!-- ==================== 1. Principal Investigator ==================== -->
   <section class="py-16 md:py-20 border-b border-slate-100">
     <div class="max-w-6xl mx-auto px-6">
       <h2 class="text-xs font-semibold uppercase tracking-widest text-slate-400 mb-8">Principal Investigator</h2>
       
-      <div class="grid md:grid-cols-12 gap-8 items-start">
-        <!-- 사진 자리 -->
-        <div class="md:col-span-3">
-          <div class="aspect-[4/5] bg-slate-200 rounded-2xl flex items-center justify-center text-slate-400 text-xs">
-            [PI Photo]
+      <div class="grid md:grid-cols-12 gap-8 md:gap-12 items-start">
+        <!-- 사진 -->
+        <div class="md:col-span-3 max-w-[240px]">
+          <div class="aspect-[4/5] bg-slate-100 rounded-2xl overflow-hidden border border-slate-200/80 shadow-sm">
+            <img src="images/jaeyoonChoi.png" alt="Prof. Jae-yoon Choi" class="w-full h-full object-cover object-top">
           </div>
         </div>
-        <!-- 소개 -->
-        <div class="md:col-span-9 space-y-4">
+
+        <!-- 프로필 및 약력 -->
+        <div class="md:col-span-9 space-y-6">
           <div>
-            <h3 class="text-2xl font-bold text-slate-900">Jae-yoon Choi</h3>
+            <h3 class="text-2xl md:text-3xl font-bold text-slate-900">Jae-yoon Choi</h3>
             <p class="text-sm font-medium text-sky-600 mt-1">Associate Professor · Department of Physics, KAIST</p>
           </div>
-          <p class="text-slate-600 leading-relaxed max-w-2xl">
-            Brief biography goes here. Research interests include experimental quantum simulation with ultracold atomic gases, optical lattices, many-body localization, and spinor condensates.
-          </p>
-          <div class="pt-2 flex flex-wrap gap-4 text-sm font-medium text-slate-600">
-            <a href="mailto:your-email@kaist.ac.kr" class="hover:text-slate-900 underline underline-offset-4">Email</a>
-            <a href="#" class="hover:text-slate-900 underline underline-offset-4">Google Scholar</a>
-            <a href="#" class="hover:text-slate-900 underline underline-offset-4">CV (PDF)</a>
+
+          <!-- 경력 및 학력 리스트 -->
+          <ul class="space-y-2 text-sm text-slate-600">
+            <li class="flex flex-col sm:flex-row sm:gap-4">
+              <span class="font-medium text-slate-400 sm:w-40 shrink-0">Mar. 2022 – Present</span>
+              <span class="text-slate-800 font-medium">Associate Professor, KAIST</span>
+            </li>
+            <li class="flex flex-col sm:flex-row sm:gap-4">
+              <span class="font-medium text-slate-400 sm:w-40 shrink-0">Jul. 2017 – Feb. 2022</span>
+              <span>Assistant Professor, KAIST</span>
+            </li>
+            <li class="flex flex-col sm:flex-row sm:gap-4">
+              <span class="font-medium text-slate-400 sm:w-40 shrink-0">Oct. 2014 – Jul. 2017</span>
+              <span>Postdoctoral Researcher, Max-Planck Institute of Quantum Optics (MPQ)</span>
+            </li>
+            <li class="flex flex-col sm:flex-row sm:gap-4">
+              <span class="font-medium text-slate-400 sm:w-40 shrink-0">Mar. 2014 – Sep. 2014</span>
+              <span>Postdoctoral Researcher, Seoul National University</span>
+            </li>
+            <li class="flex flex-col sm:flex-row sm:gap-4">
+              <span class="font-medium text-slate-400 sm:w-40 shrink-0">Sep. 2009 – Feb. 2014</span>
+              <span>Ph.D. in Physics, Seoul National University</span>
+            </li>
+            <li class="flex flex-col sm:flex-row sm:gap-4">
+              <span class="font-medium text-slate-400 sm:w-40 shrink-0">Mar. 2005 – Feb. 2009</span>
+              <span>B.S. in Physics, KAIST</span>
+            </li>
+          </ul>
+
+          <!-- 이메일 및 링크 -->
+          <div class="pt-2 flex flex-wrap gap-5 text-sm font-medium text-slate-600">
+            <a href="mailto:jaeyoon.choi@kaist.ac.kr" class="hover:text-slate-900 underline underline-offset-4">jaeyoon.choi@kaist.ac.kr</a>
+            <a href="https://scholar.google.com/" target="_blank" class="hover:text-slate-900 underline underline-offset-4">Google Scholar</a>
           </div>
         </div>
       </div>
     </div>
   </section>
 
+  
   <!-- ==================== 2. Graduate Students & Postdocs ==================== -->
   <section class="py-16 md:py-20 border-b border-slate-100">
     <div class="max-w-6xl mx-auto px-6">
@@ -167,19 +195,31 @@
     </div>
   </section>
 
-  <!-- ==================== 3. Alumni ==================== -->
+<!-- ==================== 3. Alumni ==================== -->
   <section class="py-16 md:py-20">
     <div class="max-w-6xl mx-auto px-6">
       <h2 class="text-xs font-semibold uppercase tracking-widest text-slate-400 mb-8">Alumni</h2>
       
       <ul class="divide-y divide-slate-100 text-sm">
-        <li class="py-3 flex flex-col sm:flex-row sm:justify-between gap-1">
-          <span class="font-semibold text-slate-900">Alumni Name 1 <span class="font-normal text-slate-500">(PhD, 2026)</span></span>
-          <span class="text-slate-600">Current Position / Institution</span>
+        <li class="py-3.5 flex flex-col sm:flex-row sm:justify-between gap-1">
+          <span class="font-semibold text-slate-900">Dr. Junhyeok Hur <span class="font-normal text-slate-500">(Graduate student, 2019–2025)</span></span>
+          <span class="text-slate-600">Prof. Christian Gross's group, University of Tübingen</span>
         </li>
-        <li class="py-3 flex flex-col sm:flex-row sm:justify-between gap-1">
-          <span class="font-semibold text-slate-900">Alumni Name 2 <span class="font-normal text-slate-500">(MS, 2025)</span></span>
-          <span class="text-slate-600">Current Position / Institution</span>
+        <li class="py-3.5 flex flex-col sm:flex-row sm:justify-between gap-1">
+          <span class="font-semibold text-slate-900">Dr. Kiryang Kwon <span class="font-normal text-slate-500">(Graduate student, 2018–2024)</span></span>
+          <span class="text-slate-600">Prof. Richard Fletcher's group, MIT</span>
+        </li>
+        <li class="py-3.5 flex flex-col sm:flex-row sm:justify-between gap-1">
+          <span class="font-semibold text-slate-900">Jihoon Seo <span class="font-normal text-slate-500">(Graduate student, 2021–2023)</span></span>
+          <span class="text-slate-600">Prof. Fabian Rotermund's group, KAIST</span>
+        </li>
+        <li class="py-3.5 flex flex-col sm:flex-row sm:justify-between gap-1">
+          <span class="font-semibold text-slate-900">Dr. SeungJung Huh <span class="font-normal text-slate-500">(Graduate student, 2017–2023)</span></span>
+          <span class="text-slate-600">Dept. of Physics and Chemistry, DGIST</span>
+        </li>
+        <li class="py-3.5 flex flex-col sm:flex-row sm:justify-between gap-1">
+          <span class="font-semibold text-slate-900">Dr. Kyungtae Kim <span class="font-normal text-slate-500">(Graduate student, 2017–2021)</span></span>
+          <span class="text-slate-600">Prof. Jun Ye's group, JILA</span>
         </li>
       </ul>
     </div>
