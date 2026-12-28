@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>⁷Li Quantum Gas Microscope · KAIST Ultracold Atom Lab</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
+  </style>
+</head>
+<body class="bg-white text-slate-900 antialiased selection:bg-slate-900 selection:text-white">
+
+  <!-- ==================== 상단 네비게이션 ==================== -->
+  <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-200/80">
+    <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3">
+        <span class="font-bold text-lg tracking-tight text-slate-900">JY Lab</span>
+        <span class="hidden sm:inline-block text-xs font-medium text-slate-500 border-l border-slate-300 pl-3">
+          KAIST Ultracold Atom Lab
+        </span>
+      </a>
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-600">
+        <a href="research.html" class="text-slate-900 font-semibold">Research</a>
+        <a href="publications.html" class="hover:text-slate-900 transition">Publications</a>
+        <a href="news.html" class="hover:text-slate-900 transition">News</a>
+        <a href="people.html" class="hover:text-slate-900 transition">People</a>
+        <a href="join.html" class="px-4 py-2 rounded-full bg-slate-900 text-white hover:bg-slate-700 transition">
+          Join us
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ==================== 상단 헤더 & 뒤로가기 ==================== -->
+  <section class="py-14 md:py-20 border-b border-slate-100 bg-slate-50">
+    <div class="max-w-4xl mx-auto px-6">
+      <a href="research.html" class="inline-flex items-center gap-1.5 text-sm font-medium text-slate-500 hover:text-slate-900 transition mb-6">
+        ← Back to Research
+      </a>
+      <p class="text-xs font-semibold uppercase tracking-widest text-indigo-600 mb-2">Experiment 02</p>
+      <h1 class="text-3xl md:text-5xl font-bold tracking-tight text-slate-900">
+        ⁷Li Quantum Gas Microscope
+      </h1>
+      <p class="mt-4 text-lg text-slate-600 leading-relaxed">
+        High-resolution single-site and single-atom imaging of bosonic ⁷Li atoms in two-dimensional optical lattices.
+      </p>
+    </div>
+  </section>
+
+  <!-- ==================== 세부 연구 내용 ==================== -->
+  <main class="py-16 md:py-20">
+    <div class="max-w-4xl mx-auto px-6 space-y-20">
+
+      <!-- 주제 1: Measuring nonlocal order in two dimensions -->
+      <section class="space-y-5">
+        <h2 class="text-2xl md:text-3xl font-bold tracking-tight text-slate-900">
+          Measuring nonlocal order in two dimensions
+        </h2>
+        <p class="text-slate-600 leading-relaxed">
+          Exotic quantum many-body states, such as Haldane and spin liquid phases, can exhibit remarkable features like fractional excitations and non-abelian statistics and offer new understandings of quantum entanglement in many-body quantum systems. These phases are classified by non-local correlators that can be directly measured in atomic analog quantum simulating platforms, such as optical lattices and Rydberg atom arrays. However, characterizing these phases in large systems is experimentally challenging because they are sensitive to local errors like atom loss, which suppress its signals exponentially. Additionally, protocols for systematically identifying and mitigating uncorrelated errors in analog quantum simulators are lacking. Here, we address these challenges by developing an error correction method for large-scale neutral atom quantum simulators using optical lattices.
+        </p>
+
+        <!-- 그림 추가 시 주석 해제 후 파일명 변경
+        <div class="mt-6 rounded-2xl overflow-hidden border border-slate-200/80 bg-slate-50 p-4">
+          <img src="images/Research/7li_qgm_nonlocal.png" alt="Measuring nonlocal order in 2D" class="mx-auto max-h-96 object-contain rounded-lg">
+        </div>
+        -->
+
+        <div class="pt-2 text-sm text-slate-600">
+          <span class="font-semibold text-slate-900">Reference:</span>
+          <a href="https://doi.org/10.1103/PhysRevX.14.011003" target="_blank" class="text-sky-600 hover:underline font-medium">
+            Physical Review X 14, 011003 (2024)
+          </a>
+          ·
+          <a href="https://arxiv.org/abs/2305.10592v1" target="_blank" class="text-slate-500 hover:text-slate-900 hover:underline">
+            arXiv:2305.10592
+          </a>
+        </div>
+      </section>
+
+      <hr class="border-slate-200" />
+
+      <!-- 주제 2: Quantum gas microscope of Lithium-7 atoms -->
+      <section class="space-y-5">
+        <h2 class="text-2xl md:text-3xl font-bold tracking-tight text-slate-900">
+          Quantum gas microscope of Lithium-7 atoms
+        </h2>
+        <p class="text-slate-600 leading-relaxed">
+          We demonstrate single-site and single-atom-resolved fluorescence imaging of a bosonic Mott insulator of ⁷Li atoms in an optical lattice. The fluorescence images are obtained by implementing Raman sideband cooling on a deep two-dimensional square lattice, where we collect scattered photons with a high numerical aperture objective lens. The square lattice is created by a folded retroreflected beam configuration that can reach a 2.5 mK lattice depth from a single laser source. The lattice beam is elliptically focused to have a large area with deep potential. On average, 4000 photons are collected per atom during 1 s of Raman sideband cooling and the imaging fidelity is over 95% in the central 80 × 80 lattice sites.
+        </p>
+
+        <!-- 대표 이미지 -->
+        <div class="mt-6 rounded-2xl overflow-hidden bg-black max-w-md shadow-sm">
+          <img src="images/Research/Atom.png" alt="Single-atom fluorescence imaging of 7Li atoms" class="w-full h-auto object-cover scale-[1.03]">
+        </div>
+
+        <div class="pt-2 text-sm text-slate-600">
+          <span class="font-semibold text-slate-900">Reference:</span>
+          <a href="https://doi.org/10.1103/PhysRevA.99.053604" target="_blank" class="text-sky-600 hover:underline font-medium">
+            Physical Review A 99, 053604 (2019)
+          </a>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- ==================== 하단 푸터 ==================== -->
+  <footer class="bg-white border-t border-slate-200 py-12 text-sm text-slate-500">
+    <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row justify-between gap-8">
+      <div>
+        <p class="font-bold text-slate-900">JY Lab · KAIST Ultracold Atom Lab</p>
+        <p class="mt-1">Department of Physics, KAIST</p>
+        <p>291 Daehak-ro, Yuseong-gu, Daejeon 34141, Republic of Korea</p>
+        <p class="mt-1">Contact: <a href="mailto:jaeyoon.choi@kaist.ac.kr" class="underline hover:text-slate-900">jaeyoon.choi@kaist.ac.kr</a></p>
+      </div>
+      <div class="flex gap-6 items-start">
+        <a href="research.html" class="hover:text-slate-900">Research</a>
+        <a href="publications.html" class="hover:text-slate-900">Publications</a>
+        <a href="news.html" class="hover:text-slate-900">News</a>
+        <a href="people.html" class="hover:text-slate-900">People</a>
+        <a href="join.html" class="hover:text-slate-900">Join us</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
